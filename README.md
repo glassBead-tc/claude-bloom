@@ -119,6 +119,10 @@ These scripts implement concepts from cutting-edge AI research:
 
 ## 📚 Documentation
 
+- [Usage Guide](docs/usage-guide.md) – walkthrough of the core automation scripts.
+- [Architecture Overview](docs/architecture.md) – explains how the agentic components fit together.
+- [GitHub Actions Setup](docs/github-actions.md) – required secrets and bootstrap steps for running the workflows in CI.
+
 ## 🌐 MCP Server
 A minimal TypeScript server in `mcp-server/` exposes the ADAS Meta Agent via a REST API. Run it with `npm start` in that folder and POST to `/design-agent` with a domain and iteration count. The server stores results in memory so you can fetch them again via `GET /design-agent/{sessionId}`.
 
